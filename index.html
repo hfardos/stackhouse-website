@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StackHouse Burgers</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h1 class="logo">StackHouse</h1>
+
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Smash Burgers. Real Flavor.</h2>
+    <p>Fresh ingredients. Built stacked. Served fast.</p>
+<a href="#menu" class="cta-button">View Menu</a>  
+    </section>
+
+  <!-- MENU -->
+<section id="menu" class="menu">
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <button data-filter="all">All</button>
+    <button data-filter="burger">Burgers</button>
+    <button data-filter="sides">Sides</button>
+    <button data-filter="drinks">Drinks</button>
+  </div>
+
+  <!-- MENU ITEMS -->
+  <div class="menu-items">
+
+    <!-- BURGERS -->
+    <div class="item" data-type="burger">
+      <img src="images/burger1.jpg" />
+      <div class="item-info">
+        <h3>Classic</h3>
+        <p>Beef, cheese, lettuce, sauce</p>
+        <span class="price">$8.99</span>
+      </div>
+    </div>
+
+    <div class="item" data-type="burger">
+      <img src="images/burger2.jpg" />
+      <div class="item-info">
+        <h3>Double Stack</h3>
+        <p>Double beef, double cheese</p>
+        <span class="price">$10.99</span>
+      </div>
+    </div>
+
+    <!-- SIDES -->
+    <div class="item" data-type="sides">
+      <img src="images/fries.jpg" />
+      <div class="item-info">
+        <h3>Fries</h3>
+        <p>Crispy golden fries</p>
+        <span class="price">$3.99</span>
+      </div>
+    </div>
+
+    <div class="item" data-type="sides">
+      <img src="images/onion-rings.jpg" />
+      <div class="item-info">
+        <h3>Onion Rings</h3>
+        <p>Crispy battered rings</p>
+        <span class="price">$4.99</span>
+      </div>
+    </div>
+
+    <div class="item" data-type="sides">
+      <img src="images/mozzarella-sticks.jpg" />
+      <div class="item-info">
+        <h3>Mozzarella Sticks</h3>
+        <p>Cheesy fried sticks</p>
+        <span class="price">$5.99</span>
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="item" data-type="drinks">
+      <img src="images/shake.jpg" />
+      <div class="item-info">
+        <h3>Milkshake</h3>
+        <p>Vanilla, chocolate, strawberry</p>
+        <span class="price">$4.99</span>
+      </div>
+    </div>
+
+    <div class="item" data-type="drinks">
+      <img src="images/coffee.jpg" />
+      <div class="item-info">
+        <h3>Iced Coffee</h3>
+        <p>Cold brew over ice</p>
+        <span class="price">$3.99</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>StackHouse is a modern burger spot focused on quality, speed, and flavor.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact" class="footer">
+    <p>Contact: info@stackhouse.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
